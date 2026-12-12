@@ -67,6 +67,23 @@ def pieces(segs, cutaways, total):
     return out
 
 
+def masks_for(masks, pc, s_src, s0, sp, dur, src_default, P):
+    """이 조각에 걸리는 가림 상자 → [(x,y,w,h,sigma,a,b)] (조각 안 시각).
+    출력 시각(at/to) 또는 원본 시각(src_from/src_to, src 생략 시 aroll 녹화)으로 지정."""
+    out = []
+    for m in masks or []:
+        x, y, w, h = [int(v) for v in m['box']]
+        if 'at' in m:
+            a0, b0 = m['at'] - pc['a'], m['to'] - pc['a']
+        else:
+            msrc = P.path(m.get('src')) or src_default
+            if os.path.abspath(msrc) != os.path.abspath(s_src): continue
+            a0, b0 = (m['src_from'] - s0) / sp, (m['src_to'] - s0) / sp
+        a0, b0 = max(0.0, a0), min(dur, b0)
+        if b0 - a0 > 1e-3: out.append((x, y, w, h, float(m.get('sigma', 28)), a0, b0, m.get('style', 'blur')))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('plan'); ap.add_argument('--lang', default='ko'); ap.add_argument('--out')
@@ -137,6 +154,11 @@ def main():
         if hold_piece:  # 소리가 끝난 뒤: 끝 카드만 (바탕 자체가 끝 카드)
             z = f"scale={P.W}:{P.H},setsar=1,fps=30,format=gbrp"; ly = [x for x in ly if not x[0].endswith('end.png')]
         fcx = f'[0:v]{z}[v0]'; last = 'v0'
+        if not hold_piece:  # 관리자 화면·개인정보 등 가림 (흐림 또는 모자이크) — 자막·카드는 그 위에 얹힘
+            for q, (mx, my, mw, mh, sg, ma, mb, st) in enumerate(masks_for(p.get('masks'), pc, s_src, s0, sp, dur, src, P)):
+                eff = f"gblur=sigma={sg}" if st == 'blur' else f"scale={max(2, mw // 24)}:{max(2, mh // 24)},scale={mw}:{mh}:flags=neighbor"
+                fcx += (f";[{last}]split[mA{q}][mB{q}];[mB{q}]crop={mw}:{mh}:{mx}:{my},{eff}[mC{q}]"
+                        f";[mA{q}][mC{q}]overlay={mx}:{my}:enable='between(t,{ma:.3f},{mb:.3f})'[mv{q}]"); last = f'mv{q}'
         for k, (pth, la, lb) in enumerate(ly):
             if pth.endswith('intro.png'):  # 인트로는 끝에서 0.5초 동안 서서히 사라짐
                 fo = float(it.get('dur', 3.0)) - 0.5 - pc['a']

@@ -1,0 +1,248 @@
+{
+ "_설명": "가림(masks) 시험: 연습 주제 목록 장면 아래쪽의 관리자 스위치 줄을 흐리게",
+ "size": [
+  1080,
+  1920
+ ],
+ "accent": "#E9BE5C",
+ "fonts": {
+  "bold": "/tmp/vid/fonts/font4.ttf",
+  "title": "/tmp/vid/fonts/font2.ttf",
+  "brand": "/tmp/vid/fonts/font5.ttf"
+ },
+ "aroll": {
+  "src": "/tmp/v4/src.mp4",
+  "y": 140,
+  "snap": true,
+  "xfade": 0.04,
+  "loudness": -14,
+  "segments": [
+   {
+    "label": "헤드",
+    "from": 68.6,
+    "to": 84.983
+   },
+   {
+    "label": "솔로 17~30마디",
+    "from": 157.196,
+    "to": 182.47
+   },
+   {
+    "label": "엔딩",
+    "from": 243.851,
+    "to": 257.8,
+    "to_end": true
+   }
+  ]
+ },
+ "cta": "ezimprovjazz.com",
+ "captions": [
+  {
+   "at": 3.4,
+   "to": 9.6,
+   "text": {
+    "ko": "헤드 — 원곡 멜로디 그대로",
+    "en": "The head — the tune as written"
+   }
+  },
+  {
+   "at": 16.6,
+   "to": 19.4,
+   "text": {
+    "ko": "여기서부터 솔로",
+    "en": "Here comes the solo"
+   }
+  },
+  {
+   "at": 19.5,
+   "to": 22.7,
+   "text": {
+    "ko": "내 악기 조로 바로",
+    "en": "Straight into your horn’s key"
+   }
+  },
+  {
+   "at": 34.9,
+   "to": 37.6,
+   "text": {
+    "ko": "코러스마다 새 솔로",
+    "en": "A new solo every chorus"
+   }
+  },
+  {
+   "at": 10.2,
+   "to": 13.2,
+   "text": {
+    "ko": "템포도 마음대로",
+    "en": "Any tempo you like"
+   }
+  },
+  {
+   "at": 37.9,
+   "to": 40.9,
+   "text": {
+    "ko": "엔딩도 골라서",
+    "en": "Pick your ending"
+   }
+  },
+  {
+   "at": 41.8,
+   "to": 46.6,
+   "text": {
+    "ko": "아웃트로 — 마지막 두 마디를 되풀이하고",
+    "en": "Outro — the last two bars, tagged"
+   }
+  },
+  {
+   "at": 46.8,
+   "to": 52.3,
+   "text": {
+    "ko": "듀크 또는 카운트 베이시 엔딩으로 마무리",
+    "en": "then a Duke or Count Basie ending"
+   }
+  }
+ ],
+ "music": {
+  "captions": [
+   {
+    "at": 0.0,
+    "to": 2.2,
+    "ko": "♪ 카운트 1마디",
+    "en": "♪ One-bar count-in"
+   },
+   {
+    "at": 2.2,
+    "to": 16.25,
+    "ko": "♪ 헤드 · Rose Room · 133 BPM 스윙",
+    "en": "♪ The head · Rose Room · 133 BPM swing"
+   },
+   {
+    "at": 16.25,
+    "to": 41.52,
+    "ko": "♪ 1코러스 솔로 — 이번에 새로 나온 선율",
+    "en": "♪ Solo chorus — a brand-new line"
+   },
+   {
+    "at": 41.52,
+    "to": 56,
+    "ko": "♪ 아웃트로 — 마지막 두 마디 반복 → 엔딩",
+    "en": "♪ Outro — last two bars tagged → ending"
+   }
+  ]
+ },
+ "cutaways": [
+  {
+   "at": 10.0,
+   "dur": 3.4,
+   "start": 24.0,
+   "y": 140
+  },
+  {
+   "at": 19.5,
+   "dur": 3.2,
+   "start": 36.3,
+   "y": 140
+  },
+  {
+   "at": 25.5,
+   "dur": 3.0,
+   "start": 49.0,
+   "y": 140,
+   "big": {
+    "num": {
+     "ko": "1~5",
+     "en": "1–5"
+    },
+    "label": {
+     "ko": "단계 난이도",
+     "en": "Difficulty levels"
+    }
+   }
+  },
+  {
+   "at": 31.5,
+   "dur": 3.5,
+   "start": 20.6,
+   "y": 140,
+   "big": {
+    "num": {
+     "ko": "14가지",
+     "en": "14"
+    },
+    "label": {
+     "ko": "화면 테마",
+     "en": "Screen themes"
+    }
+   }
+  },
+  {
+   "at": 37.8,
+   "dur": 3.1,
+   "start": 44.6,
+   "y": 140
+  },
+  {
+   "at": 34.9,
+   "dur": 2.7,
+   "start": 56.2,
+   "y": 140,
+   "zoom": 0
+  }
+ ],
+ "end": {
+  "overlap": 3.0,
+  "hold": 0.8,
+  "fade": 0.8,
+  "logo": "../ezimprovjazz/mark.png",
+  "brand": "EzImprovJazz",
+  "tagline": {
+   "ko": "재즈 즉흥연주, 이제 쉽게.",
+   "en": "Jazz improv, made easy."
+  },
+  "url": "ezimprovjazz.com",
+  "note": {
+   "ko": "베타 기간 회원 무료",
+   "en": "Free for members during beta"
+  }
+ },
+ "theme": {
+  "_이름": "스카이 라운지 (앱 skylounge 스킨 색) — 녹화 화면 테마에 맞춤",
+  "bg": "#DCEEF8",
+  "ink": "#0B2A40",
+  "accent": "#C2410C",
+  "muted": "#3C6178",
+  "on_accent": "#FFFFFF",
+  "serif": "/tmp/vid/fonts/font1.ttf"
+ },
+ "intro": {
+  "dur": 3.2,
+  "logo": "../ezimprovjazz/mark.png",
+  "eyebrow": {
+   "ko": "EzImprovJazz · 즉흥 솔로",
+   "en": "EzImprovJazz · improvised solo"
+  },
+  "title": [
+   "Rose",
+   "Room"
+  ],
+  "pill": {
+   "ko": "헤드 · 즉흥 솔로 · 엔딩",
+   "en": "Head · improvised solo · ending"
+  }
+ },
+ "masks": [
+  {
+   "_뜻": "연습 주제 목록 아래 관리자 스위치 줄",
+   "box": [
+    0,
+    1660,
+    1080,
+    200
+   ],
+   "src_from": 55.5,
+   "src_to": 60.5,
+   "style": "blur",
+   "sigma": 30
+  }
+ ]
+}
