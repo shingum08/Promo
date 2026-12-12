@@ -1,0 +1,26 @@
+{
+ "_설명": "기능 시험용 — 홍보자료_1.mp4에는 한 번에 이어진 연주·엔딩이 없어 구간을 임시로 고름",
+ "size": [1080, 1920], "accent": "#E9BE5C",
+ "fonts": {"bold": "/tmp/vid/fonts/font4.ttf", "title": "/tmp/vid/fonts/font2.ttf", "brand": "/tmp/vid/fonts/font5.ttf"},
+ "aroll": {"src": "/tmp/vid2/in/src.mp4", "y": 140, "snap": true, "xfade": 0.04, "loudness": -14,
+   "segments": [
+     {"label": "헤드", "from": 108.0, "to": 119.0},
+     {"label": "솔로", "from": 146.0, "to": 170.0},
+     {"label": "끝", "from": 257.0, "to": 265.0}]},
+ "title_card": {"at": 0, "to": 4.5, "lines": {"ko": ["코드만 고르면", "매번 새 솔로"], "en": ["Pick the chords,", "get a new solo"]}, "tag": {"ko": "베타 · 회원 무료", "en": "Free during beta"}},
+ "cta": "ezimprovjazz.com",
+ "captions": [
+   {"at": 0.3, "to": 5.5, "text": {"ko": "헤드 — 원곡 멜로디", "en": "The head — the tune as written"}},
+   {"at": 11.2, "to": 14.5, "text": {"ko": "이제 솔로로", "en": "Now the solo"}},
+   {"at": 25.0, "to": 29.0, "text": {"ko": "솔로는 계속 흐르고", "en": "The solo keeps going"}}
+ ],
+ "music": {"captions": "auto"},
+ "cutaways": [
+   {"at": 16.0, "dur": 2.9, "start": 60.4, "y": 140},
+   {"at": 20.0, "dur": 3.7, "start": 204.6, "y": 150, "big": {"num": {"ko": "14가지", "en": "14"}, "label": {"ko": "화면 테마", "en": "Screen themes"}}}
+ ],
+ "end": {"overlap": 2.5, "hold": 1.0, "fade": 1.5, "logo": "../ezimprovjazz/mark.png", "brand": "EzImprovJazz",
+   "lines": {"ko": ["코드만 고르면, 매번 새 솔로", "재즈 즉흥 연습 · 반주 · 베이스 워킹"], "en": ["Pick the chords, get a fresh solo", "Jazz improv practice · Play-along · Walking bass"]},
+   "button": {"ko": "지금 무료로 시작하기", "en": "Start free now"}, "url": "ezimprovjazz.com",
+   "note": {"ko": "베타 기간 회원 모든 기능 무료", "en": "All features free for members during beta"}}
+}

@@ -1,0 +1,364 @@
+{
+ "_설명": "EzImprovJazz 1분 홍보 영상 계획서. 바꿀 것은 이 파일뿐 — render.py는 고정.",
+ "size": [
+  1080,
+  1920
+ ],
+ "accent": "#E9BE5C",
+ "fonts": {
+  "bold": "/tmp/vid/fonts/font4.ttf",
+  "title": "/tmp/vid/fonts/font2.ttf",
+  "brand": "/tmp/vid/fonts/font5.ttf"
+ },
+ "source": "/tmp/vid2/in/src.mp4",
+ "music": {
+  "src": "/tmp/vid2/music_88.wav",
+  "start": 0,
+  "loudness": -14,
+  "beat_snap": true,
+  "_음악자막": "music_map.py 제안(반주 시작 89 BPM → 숨 고르기 → 고조 → 숨 고르기)을 곡·템포 정보로 다듬음",
+  "captions": [
+   {
+    "at": 0.0,
+    "to": 34.5,
+    "ko": "♪ It Had to Be You · 88 BPM 느긋한 스윙",
+    "en": "♪ It Had to Be You · 88 BPM easy swing"
+   },
+   {
+    "at": 34.5,
+    "to": 43.0,
+    "ko": "♪ 잠시 숨 고르기",
+    "en": "♪ Easing off for a moment"
+   },
+   {
+    "at": 43.0,
+    "to": 47.5,
+    "ko": "♪ 다시 살짝 고조",
+    "en": "♪ Building up again"
+   },
+   {
+    "at": 47.5,
+    "to": 50.9,
+    "ko": "♪ 차분하게 마무리로",
+    "en": "♪ Settling toward the end"
+   }
+  ],
+  "_음악": "앱 반주를 88 BPM으로 따로 렌더링(It Had to Be You, 테너·피아노·베이스·드럼 스윙). 12/12 운영자: 130 BPM은 홍보용으로 너무 빠름"
+ },
+ "title_card": {
+  "scenes": [
+   0,
+   1
+  ],
+  "lines": {
+   "ko": [
+    "코드만 고르면",
+    "매번 새 솔로"
+   ],
+   "en": [
+    "Pick the chords,",
+    "get a new solo"
+   ]
+  },
+  "tag": {
+   "ko": "베타 · 회원 무료",
+   "en": "Free during beta"
+  }
+ },
+ "cta": "ezimprovjazz.com",
+ "scenes": [
+  {
+   "start": 155.5,
+   "dur": 5.0,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "연습할 솔로가",
+      "en": "A fresh solo"
+     },
+     "at": 0.3,
+     "to": 2.6
+    },
+    {
+     "text": {
+      "ko": "매번 새로 나와요",
+      "en": "every single time"
+     },
+     "at": 2.6,
+     "to": 5.0
+    }
+   ]
+  },
+  {
+   "start": 160.5,
+   "dur": 5.0,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "반주에 맞춰",
+      "en": "Play along"
+     },
+     "at": 0,
+     "to": 2.2
+    },
+    {
+     "text": {
+      "ko": "바로 따라 불기",
+      "en": "with the band"
+     },
+     "at": 2.2,
+     "to": 5.0
+    }
+   ]
+  },
+  {
+   "start": 12.0,
+   "dur": 2.0,
+   "y": 120,
+   "caps": [
+    {
+     "text": {
+      "ko": "iReal Pro 곡도",
+      "en": "Got iReal Pro charts?"
+     },
+     "at": 0,
+     "to": 2.0
+    }
+   ]
+  },
+  {
+   "start": 211.0,
+   "dur": 2.5,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "그대로 불러와요",
+      "en": "Import them as-is"
+     },
+     "at": 0,
+     "to": 2.5
+    }
+   ]
+  },
+  {
+   "start": 60.4,
+   "dur": 2.9,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "내 악기 조로",
+      "en": "In your horn’s key"
+     },
+     "at": 0,
+     "to": 1.5
+    },
+    {
+     "text": {
+      "ko": "트럼펫·색소폰·트롬본",
+      "en": "Trumpet · Sax · Trombone"
+     },
+     "at": 1.5,
+     "to": 2.9
+    }
+   ]
+  },
+  {
+   "start": 67.4,
+   "dur": 3.4,
+   "y": 300,
+   "caps": [],
+   "big": {
+    "num": {
+     "ko": "1~5",
+     "en": "1–5"
+    },
+    "label": {
+     "ko": "단계 난이도",
+     "en": "Difficulty levels"
+    }
+   }
+  },
+  {
+   "start": 112.5,
+   "dur": 3.5,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "음표 색으로",
+      "en": "Color-coded notes"
+     },
+     "at": 0,
+     "to": 1.7
+    },
+    {
+     "text": {
+      "ko": "코드톤이 한눈에",
+      "en": "Spot chord tones fast"
+     },
+     "at": 1.7,
+     "to": 3.5
+    }
+   ]
+  },
+  {
+   "start": 140.0,
+   "dur": 3.0,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "어려운 마디만",
+      "en": "Pick the tough bars"
+     },
+     "at": 0,
+     "to": 3.0
+    }
+   ]
+  },
+  {
+   "start": 167.3,
+   "dur": 3.0,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "골라서 반복",
+      "en": "and loop them"
+     },
+     "at": 0,
+     "to": 3.0
+    }
+   ]
+  },
+  {
+   "start": 204.6,
+   "dur": 3.7,
+   "y": 150,
+   "caps": [],
+   "big": {
+    "num": {
+     "ko": "14가지",
+     "en": "14"
+    },
+    "label": {
+     "ko": "화면 테마",
+     "en": "Screen themes"
+    }
+   }
+  },
+  {
+   "start": 216.2,
+   "dur": 2.0,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "베이스 워킹도",
+      "en": "Walking bass, too"
+     },
+     "at": 0,
+     "to": 2.0
+    }
+   ]
+  },
+  {
+   "start": 232.2,
+   "dur": 3.5,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "베이스 라인 악보까지",
+      "en": "Bass lines on the page"
+     },
+     "at": 0,
+     "to": 1.7
+    },
+    {
+     "text": {
+      "ko": "매번 새로",
+      "en": "new every time"
+     },
+     "at": 1.7,
+     "to": 3.5
+    }
+   ]
+  },
+  {
+   "start": 302.0,
+   "dur": 5.0,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "연습 주제를 골라",
+      "en": "Choose a practice focus"
+     },
+     "at": 0,
+     "to": 2.5
+    },
+    {
+     "text": {
+      "ko": "가이드톤·펜타토닉",
+      "en": "Guide tones · Pentatonics"
+     },
+     "at": 2.5,
+     "to": 5.0
+    }
+   ]
+  },
+  {
+   "start": 310.5,
+   "dur": 6.4,
+   "y": 140,
+   "caps": [
+    {
+     "text": {
+      "ko": "오늘의 솔로를",
+      "en": "Today’s solo —"
+     },
+     "at": 0,
+     "to": 3.2
+    },
+    {
+     "text": {
+      "ko": "오늘 연습하세요",
+      "en": "practice it today"
+     },
+     "at": 3.2,
+     "to": 6.4
+    }
+   ]
+  }
+ ],
+ "end": {
+  "dur": 5.5,
+  "logo": "mark.png",
+  "brand": "EzImprovJazz",
+  "lines": {
+   "ko": [
+    "코드만 고르면, 매번 새 솔로",
+    "재즈 즉흥 연습 · 반주 · 베이스 워킹"
+   ],
+   "en": [
+    "Pick the chords, get a fresh solo",
+    "Jazz improv practice · Play-along · Walking bass"
+   ]
+  },
+  "button": {
+   "ko": "지금 무료로 시작하기",
+   "en": "Start free now"
+  },
+  "url": "ezimprovjazz.com",
+  "note": {
+   "ko": "베타 기간 회원 모든 기능 무료",
+   "en": "All features free for members during beta"
+  }
+ },
+ "_경로": "source·music.src는 화면 녹화 파일 경로로 바꿀 것 (12/11 앱 녹화 '홍보자료_1.mp4', 5분 23초). fonts가 없으면 Noto CJK로 대신함"
+}
