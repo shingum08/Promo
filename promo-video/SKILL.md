@@ -64,7 +64,7 @@ python3 scripts/timeline.py timeline.json --lang ko --stills 2 17 41  # 출력 �
 python3 scripts/timeline.py timeline.json --lang ko --out promo_ko.mp4
 ```
 - **인트로·엔딩 카드는 녹화 화면의 앱 스킨 색으로** (`theme`: bg·ink·accent·muted·serif — 앱 template.html의 `html[data-theme=…]` 값을 가져온다). `intro`는 로고·머리글·곡 제목 두 줄(둘째 줄 포인트색)·알약 꼬리표·아래 오선, 음악이 흐르는 처음 몇 초를 덮고 사라진다. `end`는 로고·브랜드·한 줄 소개·테두리 알약 주소·안내·오선.
-- **가리기(`masks`)**: 관리자 화면·개인정보가 보이는 부분은 먼저 그 구간을 빼는 게 원칙이고, 장면은 쓰고 싶은데 일부만 문제면 상자를 흐리게(`"style": "blur"`, `sigma` 기본 28) 또는 모자이크(`"pixelate"`)로 가린다.
+- **가리기(`masks`)**: 관리자 화면·개인정보가 보이는 부분은 먼저 그 구간을 빼는 게 원칙이고, 장면은 쓰고 싶은데 일부만 문제면 상자를 흐리게(`"style": "blur"`, `sigma` 기본 28) 또는 모자이크(`"pixelate"`)로 가린다. **기본은 흐림** — 운영자 선호(12/13), 모자이크는 따로 요청할 때만.
   `{"box": [x, y, w, h], "src_from": 55.5, "src_to": 60.5}` — 상자는 **출력 화면(1080×1920) 좌표**, 시간은 원본 녹화 시각(그 장면이 aroll이든 끼운 장면이든 따라감, 다른 파일이면 `"src"`). 출력 시각으로 지정하려면 `"at"`, `"to"`.
   가린 장면은 `zoom: 0`으로 두면 상자가 밀리지 않는다. 정지 화면으로 글자가 안 읽히는지 꼭 확인. 자막·카드는 가림 위에 얹힌다. 예시 `examples/mask_test/timeline.json`.
 - 겹치는 그림은 RGB에서 합성하고 마지막에 BT.709로 한 번만 바꾼다 (조각마다 색이 달라지지 않게).
